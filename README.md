@@ -47,7 +47,9 @@ Create, join, leave and manage social service events, with email, Google and Git
 
 ## Now
 
-Intern at [Indiv Digital](https://indivdigital.com) in Dhaka, where I design AI-driven production systems. The biggest one is an AI software factory: one request, for example "an ERP for a business", becomes a researched feature table for approval, and then a parallel build by 17 Claude Code agents in 5 teams (product, design, architecture, development and quality), with approval gates and memory between sessions.
+Technology Manager at [Indiv Digital](https://indivdigital.com) in Dhaka since December 2026. I own the technology for all of the group's businesses: Indiv Digital, Digicare BD, Learniby and the others.
+
+Before that I was an intern there, designing AI-driven production systems. The biggest one is an AI software factory: one request, for example "an ERP for a business", becomes a researched feature table for approval, and then a parallel build by 17 Claude Code agents in 5 teams (product, design, architecture, development and quality), with approval gates and memory between sessions.
 
 First in my Ostad full stack batch, with 99.7% in quizzes and 100% in assignments, live tests and coding tests.
 
