@@ -6,7 +6,7 @@ I design and build complete web platforms, from the domain model to a tested sys
 
 I work in two stacks and I am equally strong in both. Laravel with Livewire, Filament or React through Inertia. MERN with Next.js, Express, MongoDB and TypeScript. I pick the stack that fits the product, not the other way round.
 
-Three platforms so far, all designed, built and shipped by me: a live hiring platform with 1,590 tests, a 7-role restaurant platform with 2,508 tests, and a MERN events platform with a JWT-secured API.
+Four platforms so far, all designed, built and shipped by me: a live hiring platform with 1,590 tests, a 7-role restaurant platform with 2,508 tests, a 3-role pizza ordering platform with Stripe subscriptions, and a community events platform with a JWT-secured API.
 
 ## How I build
 
@@ -19,7 +19,7 @@ Three platforms so far, all designed, built and shipped by me: a live hiring pla
 
 ## Main projects
 
-**[HearBack](https://github.com/Md-Foisal/job-board)**, hiring platform (Laravel). [Live at hearbackjobs.com](https://hearbackjobs.com)
+**[HearBack](https://github.com/Md-Foisal/job-board)**, hiring platform (Laravel). [Live at hearbackjobs.com](https://hearbackjobs.com) and [film](https://youtu.be/ZavoyqCT30E)
 
 > 35 models, 40 domain actions, 19 policies and 9 ADRs, delivered in 9 layers with 1,590 tests in CI.
 
@@ -30,6 +30,12 @@ Candidates, employers and staff in one system: jobs, applications with a timelin
 > 7 roles in one real-time platform, 2,508 Pest tests, PHPStan level 7, WCAG 2.2 AA checked with axe.
 
 Online ordering for delivery, pickup and dine-in with a QR code on each table, table booking with deposits, a cashier screen, a live kitchen display, a waiter floor plan, rider runs, manager stock and rota, and owner reports. Built with Laravel 13, React 19, Inertia, strict TypeScript, Tailwind CSS, Reverb and Stripe in test mode, from a brief for a fictional restaurant. The demo runs on a free server, so the first load can take a minute.
+
+**[PizzaHub](https://github.com/Md-Foisal/pizzahub-client)**, pizza ordering platform (MERN). [Live](https://pizzahub-dhaka.vercel.app) and [film](https://youtu.be/xIaD8_WPDvQ)
+
+> The server works out every discount itself, and Premium turns on only after Stripe's signed webhook confirms the payment.
+
+Customers order for the day they want, use coupons, follow the order on a timeline and review it once the shop accepts. Shop owners get a sales report with CSV export, their own coupons and a sold out switch. Admins approve new items and see every payment. A Next.js 16, TypeScript and Better Auth client with a separate [Express 5 and MongoDB API](https://github.com/Md-Foisal/pizzahub-server), Stripe in test mode, and 52 tests in CI across the two repos.
 
 **[Kindred](https://github.com/Md-Foisal/kindred-client)**, community events platform (MERN). [Live](https://kindred-events.vercel.app) and [film](https://youtu.be/gdyQ4FAR8_4)
 
